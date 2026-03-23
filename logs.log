@@ -1,0 +1,3 @@
+GET /joyas/1 En la fecha 1.774.287.212.128
+GET /joyas En la fecha 1.774.287.214.937
+GET /joyas?limit=2&page=2 En la fecha 23-03-2026, 2:42:36 p. m.
